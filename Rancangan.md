@@ -1,8 +1,8 @@
+# Rancangan
 
 1. Flowchart
 
-
-
+    terdapat di file trpisah "flowchart.png"
 
 2. Rancangan Struct
 Program menggunakan satu tipe data `struct BahanPangan` yang menyimpan 3 atribut inti untuk setiap jenis bahan makanan, serta ditampung dalam array berkapasitas maksimal 25 data
