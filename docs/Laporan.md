@@ -3,7 +3,7 @@
 * **Nama:** Muhammad Rasya Fahri
 * **NIM:** 2613132
 * **Kelas:** MKB 1B
-* **Link Presentasi Video:**
+* **Link Presentasi Video:** https://youtu.be/TJ4YfgclN44?si=Ih4A3WuXuOzj1VgD
 
 ## 1. Analisis Masalah & Bukti Empathize
 Mahasiswa yang tinggal di kos sering kesulitan memantau sisa persediaan bahan pangan harian (seperti beras, telur, mi instan, minyak goreng, dan bumbu dapur) karena tidak memiliki pencatatan sederhana. Berdasarkan pengamatan dan pengalaman sehari-hari di kos, ketiadaan catatan stok membuat kita atau mahasiswa yang tinggal di kos sering membeli bahan yang sebenarnya masih tersedia atau kehabisan bahan pokok saat ingin memasak.

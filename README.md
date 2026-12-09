@@ -6,7 +6,7 @@
 
 **Mata Kuliah:** Algoritma dan Pemrograman C
 
-**Link Video Presentasi:** 
+**Link Video Presentasi:** https://youtu.be/TJ4YfgclN44?si=Ih4A3WuXuOzj1VgD
 
 ---
 
